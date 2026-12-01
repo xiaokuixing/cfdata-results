@@ -52,5 +52,3 @@
 162.159.128.65:443#HKG-10.19MB/s-Asia Pacific
 172.65.90.27:443#10.12MB/s-LAX-North America
 104.17.128.164:443#10.01MB/s-SJC-North America
-104.24.196.20:443#7.06MB/s-LAX-North America
-104.24.197.20:443#6.77MB/s-LAX-North America
