@@ -1,3 +1,0 @@
-vless://00000000-0000-0000-0000-000000000001@1.1.1.1:443?encryption=none&security=tls&sni=example.com&type=ws&host=example.com&path=%2F#US-Test-01
-vless://00000000-0000-0000-0000-000000000002@2.2.2.2:443?encryption=none&security=tls&sni=example.com&type=ws&host=example.com&path=%2F#HK-Test-01
-vless://00000000-0000-0000-0000-000000000003@3.3.3.3:443?encryption=none&security=tls&sni=example.com&type=ws&host=example.com&path=%2F#Test-Plain-01
